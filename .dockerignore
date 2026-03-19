@@ -1,0 +1,17 @@
+# ignore virtual environments
+env/
+.venv/
+
+# ignore python cache
+__pycache__/
+*.pyc
+
+# ignore git
+.git/
+
+# ignore large data (IMPORTANT)
+*.npy
+*.pkl
+
+# ignore OS files
+.DS_Store
